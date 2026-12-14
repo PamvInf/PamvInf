@@ -21,5 +21,6 @@ Offensive Security • Artificial Intelligence • Cybersecurity Research
 
 # 🏆 Certifications
 
+- 🕷️ **OSWE — OffSec Web Expert**
 - 🧠 **CRTO — Certified Red Team Operator**
 - 🛡️ **CPTS — Certified Penetration Testing Specialist**
